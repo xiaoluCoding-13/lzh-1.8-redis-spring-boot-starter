@@ -1,0 +1,5 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.lzh.redis.config.RedisConfig,\
+com.lzh.redis.config.RedissonConfig,\
+com.lzh.redis.util.RedisUtil,\
+com.lzh.redis.advice.DistributedLockAdvice
